@@ -17,9 +17,9 @@ Paragraph 3: Xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx
 
 ---
 
-> Blockquoted Line #1  
-> Blockquoted Line #2  
-> Blockquoted Line #3  
+> Blockquoted Line 1  
+> Blockquoted Line 2  
+> Blockquoted Line 3  
 
 ---
 
@@ -42,5 +42,52 @@ Paragraph 3: Xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx
 - Unordered List C - Item 1
 - Unordered List C - Item 2
 - Unordered List C - Item 3
+
+---
+
+1. Ordered List A - Item 1
+2. Ordered List A - Item 2
+3. Ordered List A - Item 3
+
+---
+
+1. Ordered List B - Item 1
+1. Ordered List B - Item 2
+1. Ordered List B - Item 3
+
+---
+
+* Mixed-ordered List A - Item 1
+* Mixed-ordered List A - Item 2
+* Mixed-ordered List A - Item 3
+  1. Ordered List A3 - Item 1
+  1. Ordered List A3 - Item 2
+  1. Ordered List A3 - Item 3
+
+---
+
+1. Mixed-ordered List B - Item 1
+1. Mixed-ordered List B - Item 2
+1. Mixed-ordered List B - Item 3
+   * Unordered List B3 - Item 1
+   * Unordered List B3 - Item 2
+   * Unordered List B3 - Item 3
+
+---
+
+    Code Statement 1
+    Code Statement 2
+    Code Statement 3
+
+---
+
+---
+***
+___
+
+---
+
+[GitHub](https://github.com/)  
+[[my internal link|internal-ref]]
 
 ---
