@@ -88,7 +88,36 @@ ___
 ---
 
 [GitHub](https://github.com/)  
-[[Page 1|page-1]]
-[[Page 2|page-2]]
+[[Page 1|page-1]]  
+[[Page 2|page-2]]  
 
 ---
+
+_Italic Text 1_  
+*Italic Text 2*  
+
+**Bold Text 1**  
+__Bold Text 2__  
+
+---
+
+Xxx `Some Code Statement` xxx.
+
+---
+
+`Code Statement 1`  
+`Code Statement 2`  
+`Code Statement 3`  
+
+---
+
+![Unicorn](https://github.com/unicorn.png)  
+[Unicorn](https://github.com/unicorn.png)
+
+---
+
+https://github.com/
+
+---
+
+\[GitHub](https://github.com/)
