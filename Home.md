@@ -88,6 +88,7 @@ ___
 ---
 
 [GitHub](https://github.com/)  
-[[my internal link|internal-ref]]
+[[Page 1|page-1]]
+[[Page 2|page-2]]
 
 ---
